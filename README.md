@@ -3,7 +3,7 @@
 Control of a single-electromagnet magnetic levitation system (Inteco MagLev) developed for the Mechatronics laboratory at Politecnico di Milano.
 A steel ball is levitated below an electromagnet. Its vertical position is measured by an optical sensor, and the coil is driven by a PWM control signal.
 
-The repository contains the identified model of the plant, a family of controllers (gain-scheduled LQR, LQR with state observers, fixed-gain PID), and the Simulink models used both in simulation and on the physical test bench. The full description of the project is in [`Report_MagLev.pdf`](Report_MagLev.pdf).
+The repository contains the identified model of the plant, a family of controllers (gain-scheduled LQR, LQR with state observers, fixed-gain PID), and the Simulink models used both in simulation and on the physical test bench. The full description of the project is in [`Report_MagLev.pdf`](Report_MagLev.pdf), while the file [`Slides_MagLev.pptx`](Report_MagLev.pptx) contains a shorter overview and the videos of several tests performed.
 
 ---
 
