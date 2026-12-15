@@ -131,6 +131,6 @@ To repeat the identification, run `parameter_estimation.m`. It regenerates the `
 
 ## Authors
 
-Caterina Brunetti, Alessia Cecchini, Federico Della Vittoria, Tareq El Kajjyouy.
+Caterina Brunetti, Alessia Cecchini, Federico Della Vittoria, Tareq El Kajjyouy (@tareq030303).
 
 Politecnico di Milano — MSc Mechanical Engineering (Mechatronics and Robotics), Mechatronics laboratory project.
