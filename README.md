@@ -1,4 +1,4 @@
-# MagLev — Magnetic Levitation Control
+# MagLev — Magnetic Levitation Control - Semester Project
 
 Control of a single-electromagnet magnetic levitation system (Inteco MagLev) developed for the Mechatronics laboratory at Politecnico di Milano.
 A steel ball is levitated below an electromagnet. Its vertical position is measured by an optical sensor, and the coil is driven by a PWM control signal.
