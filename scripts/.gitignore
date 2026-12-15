@@ -1,0 +1,60 @@
+# ===== MATLAB =====
+# Editor autosave / backup files
+*.asv
+*.m~
+*~
+
+# Compiled MEX files
+*.mex*
+
+# Crash dumps
+matlab_crash_dump.*
+java.log.*
+hs_err_pid*.log
+
+# Large MATLAB workspace / figure exports created during analysis
+# (the identified coefficients and noise measurements ARE tracked)
+*.fig
+results/
+output/
+
+# ===== Simulink =====
+# Cache and build folders
+slprj/
+*.slxc
+*.autosave
+*.slx.r20*
+*.mdl.r20*
+*.bak
+*.original
+
+# Code generation (Simulink Coder / Real-Time / Desktop Real-Time)
+codegen/
+*_grt_rtw/
+*_ert_rtw/
+*_sldrt_rtw/
+*_rtwin_rtw/
+*_rtwin/
+*.rxw64
+*.rwd
+*.tlh
+rtwbuild*/
+
+# Simulation Data Inspector sessions / logs
+*.mldatx
+*.sdi
+
+# ===== Project =====
+# Simulink Project / MATLAB Project local cache
+resources/project/*.xml.bak
+*.prj.bak
+
+# ===== Operating system =====
+.DS_Store
+Thumbs.db
+desktop.ini
+~$*
+
+# ===== Editors =====
+.vscode/
+.idea/
